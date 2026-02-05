@@ -1,0 +1,6 @@
+# Required libraries for the LoRa Mesh Messenger project.
+# The Heltec ESP32 library is installed via the board manager, not the library manager.
+# See the setup guide for instructions.
+
+ArduinoJson
+TinyGPSPlus
